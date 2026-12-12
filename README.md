@@ -28,12 +28,14 @@ Mi espacio personal para listas, tareas y documentos. Es una PWA que funciona si
 
 ## Tecnologías
 
-| Área | Uso habitual | También he trabajado con |
-| --- | --- | --- |
-| **Backend** | PHP, Laravel | Node.js, Express, C#, .NET 8 |
-| **Frontend** | JavaScript, React, Tailwind CSS | TypeScript, Angular |
-| **Datos** | MySQL | SQL Server, Firestore |
-| **Herramientas** | Git, Docker, Linux | PHPUnit, PHPStan, Railway |
+| Área | Tecnologías |
+| --- | --- |
+| **Backend** | PHP, Laravel, Spring Boot, C#, .NET, Node.js, Express |
+| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Angular, Tailwind CSS |
+| **Móvil** | Kotlin, Jetpack Compose, aplicaciones web instalables (PWA) |
+| **Bases de datos** | MySQL, SQL Server, Firestore |
+| **Otros lenguajes** | C, C++ |
+| **Herramientas** | Git, Docker, Linux, PHPUnit, PHPStan, Railway |
 
 ## Certificación
 
