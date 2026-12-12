@@ -110,15 +110,86 @@ Mi espacio personal para listas, tareas y documentos. Se instala como una aplica
 
 ## Tecnologías
 
-| Área | Con qué trabajo y dónde lo he usado |
-| --- | --- |
-| **Móvil** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-movil-oscuro.svg"><img src="assets/iconos-movil-claro.svg" height="38" alt=""></picture><br>Kotlin, Jetpack Compose, React Native, PWA<br><sub>ZoneTask, StreetSignal, Indexa</sub> |
-| **Interfaz** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-interfaz-oscuro.svg"><img src="assets/iconos-interfaz-claro.svg" height="38" alt=""></picture><br>React, TypeScript, JavaScript, Angular, Tailwind CSS, HTML, CSS<br><sub>Ciclo Finca 4, Cine Manager, proyectos universitarios</sub> |
-| **Servidor** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-servidor-oscuro.svg"><img src="assets/iconos-servidor-claro.svg" height="38" alt=""></picture><br>Laravel, PHP, .NET, C#, Spring Boot, Java, Node.js, Express<br><sub>Ciclo Finca 4, ZoneTask, StreetSignal, proyectos universitarios</sub> |
-| **Datos** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-datos-oscuro.svg"><img src="assets/iconos-datos-claro.svg" height="38" alt=""></picture><br>MySQL, SQL Server, Firestore<br><sub>Todos los proyectos anteriores y proyectos universitarios</sub> |
-| **Pruebas** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-pruebas-oscuro.svg"><img src="assets/iconos-pruebas-claro.svg" height="38" alt=""></picture><br>PHPUnit, xUnit, Jest, PHPStan<br><sub>Ciclo Finca 4, StreetSignal</sub> |
-| **Despliegue** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-despliegue-oscuro.svg"><img src="assets/iconos-despliegue-claro.svg" height="38" alt=""></picture><br>Docker, GitHub Actions, Nginx, Linux, Git<br><sub>Cine Manager, Ciclo Finca 4, StreetSignal</sub> |
-| **Otros** | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos-otros-oscuro.svg"><img src="assets/iconos-otros-claro.svg" height="38" alt=""></picture><br>C++, C, Python<br><sub>Proyectos universitarios, Análisis de comentarios</sub> |
+<table>
+  <tr>
+    <td valign="top" width="600">
+      <p><b>Interfaz</b></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/react-oscuro.svg"><img src="assets/iconos/react-claro.svg" width="38" height="38" alt="" title="React"></picture>
+      <picture><img src="assets/iconos/ts.svg" width="38" height="38" alt="" title="TypeScript"></picture>
+      <picture><img src="assets/iconos/js.svg" width="38" height="38" alt="" title="JavaScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/angular-oscuro.svg"><img src="assets/iconos/angular-claro.svg" width="38" height="38" alt="" title="Angular"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/tailwind-oscuro.svg"><img src="assets/iconos/tailwind-claro.svg" width="38" height="38" alt="" title="Tailwind CSS"></picture>
+      <picture><img src="assets/iconos/html.svg" width="38" height="38" alt="" title="HTML"></picture>
+      <picture><img src="assets/iconos/css.svg" width="38" height="38" alt="" title="CSS"></picture><br>
+      React, TypeScript, JavaScript, Angular, Tailwind, HTML y CSS<br>
+      <sub>Ciclo Finca 4, Cine Manager y proyectos universitarios</sub>
+    </td>
+    <td valign="top" width="600">
+      <p><b>Servidor</b></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/laravel-oscuro.svg"><img src="assets/iconos/laravel-claro.svg" width="38" height="38" alt="" title="Laravel"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/php-oscuro.svg"><img src="assets/iconos/php-claro.svg" width="38" height="38" alt="" title="PHP"></picture>
+      <picture><img src="assets/iconos/dotnet.svg" width="38" height="38" alt="" title=".NET"></picture>
+      <picture><img src="assets/iconos/cs.svg" width="38" height="38" alt="" title="C#"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/spring-oscuro.svg"><img src="assets/iconos/spring-claro.svg" width="38" height="38" alt="" title="Spring Boot"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/java-oscuro.svg"><img src="assets/iconos/java-claro.svg" width="38" height="38" alt="" title="Java"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/nodejs-oscuro.svg"><img src="assets/iconos/nodejs-claro.svg" width="38" height="38" alt="" title="Node.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/express-oscuro.svg"><img src="assets/iconos/express-claro.svg" width="38" height="38" alt="" title="Express"></picture><br>
+      Laravel, PHP, .NET, C#, Spring Boot, Java, Node.js y Express<br>
+      <sub>Ciclo Finca 4, ZoneTask, StreetSignal y proyectos universitarios</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <p><b>Móvil</b></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/kotlin-oscuro.svg"><img src="assets/iconos/kotlin-claro.svg" width="38" height="38" alt="" title="Kotlin"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/androidstudio-oscuro.svg"><img src="assets/iconos/androidstudio-claro.svg" width="38" height="38" alt="" title="Android"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/react-oscuro.svg"><img src="assets/iconos/react-claro.svg" width="38" height="38" alt="" title="React"></picture><br>
+      Kotlin, Jetpack Compose, React Native y PWA<br>
+      <sub>ZoneTask, StreetSignal e Indexa</sub>
+    </td>
+    <td valign="top" width="50%">
+      <p><b>Datos</b></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/mysql-oscuro.svg"><img src="assets/iconos/mysql-claro.svg" width="38" height="38" alt="" title="MySQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/firebase-oscuro.svg"><img src="assets/iconos/firebase-claro.svg" width="38" height="38" alt="" title="Firestore"></picture><br>
+      MySQL, SQL Server y Firestore<br>
+      <sub>Ciclo Finca 4, ZoneTask, Indexa y proyectos universitarios</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <p><b>Despliegue</b></p>
+      <picture><img src="assets/iconos/docker.svg" width="38" height="38" alt="" title="Docker"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/githubactions-oscuro.svg"><img src="assets/iconos/githubactions-claro.svg" width="38" height="38" alt="" title="GitHub Actions"></picture>
+      <picture><img src="assets/iconos/nginx.svg" width="38" height="38" alt="" title="Nginx"></picture><br>
+      Docker, GitHub Actions y Nginx<br>
+      <sub>Cine Manager, Ciclo Finca 4 y StreetSignal</sub>
+    </td>
+    <td valign="top" width="50%">
+      <p><b>Pruebas</b></p>
+      <picture><img src="assets/iconos/jest.svg" width="38" height="38" alt="" title="Jest"></picture><br>
+      PHPUnit, xUnit, Jest y PHPStan<br>
+      <sub>Ciclo Finca 4 y StreetSignal</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <p><b>Herramientas</b></p>
+      <picture><img src="assets/iconos/git.svg" width="38" height="38" alt="" title="Git"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/github-oscuro.svg"><img src="assets/iconos/github-claro.svg" width="38" height="38" alt="" title="GitHub"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/linux-oscuro.svg"><img src="assets/iconos/linux-claro.svg" width="38" height="38" alt="" title="Linux"></picture><br>
+      Git, GitHub, Jira y Linux<br>
+      <sub>Trabajo en equipo y proyectos propios</sub>
+    </td>
+    <td valign="top" width="50%">
+      <p><b>Otros lenguajes</b></p>
+      <picture><img src="assets/iconos/cpp.svg" width="38" height="38" alt="" title="C++"></picture>
+      <picture><img src="assets/iconos/c.svg" width="38" height="38" alt="" title="C"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/python-oscuro.svg"><img src="assets/iconos/python-claro.svg" width="38" height="38" alt="" title="Python"></picture><br>
+      C++, C y Python<br>
+      <sub>Proyectos universitarios y Análisis de comentarios</sub>
+    </td>
+  </tr>
+</table>
 
 ## Cómo trabajo
 

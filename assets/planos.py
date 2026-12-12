@@ -189,13 +189,14 @@ class Plano:
             k.append(f"{round(100 * s / total, 3):g}%{{{prop}{curva}}}")
         self.css.append(f"@keyframes {nom}{{{''.join(k)}}}{selector}{{animation:{nom} {total:g}s {extra or 'linear infinite'}}}")
 
-    def escribir(self):
-        t = self.t
+    def escribir(self, abajo=None):
+        """abajo: hasta dónde llega el dibujo. Recorta el margen para que los muros queden al borde."""
+        vista = f"25 25 {self.w - 50} {abajo - 25}" if abajo else f"0 0 {self.w} {self.h}"
         defs = "".join(f'<path id="{k}" d="{d}"/>' for k, d in sorted(self.usados.items()))
         css = (".m{display:none}@media (max-width:560px){.d{display:none}.m{display:inline}}"
                + "".join(self.css)
                + "@media (prefers-reduced-motion:reduce){*{animation:none!important}.mov{display:none}}")
-        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" role="img" aria-label="{self.desc}">'
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vista}" role="img" aria-label="{self.desc}">'
                f"<title>{self.desc}</title><style>{css}</style><defs>{defs}</defs>{''.join(self.piezas)}</svg>\n")
         f = SALIDA / f"{self.nombre}-{self.tema}.svg"
         f.write_text(svg, encoding="utf-8")
@@ -274,7 +275,7 @@ def portada(tema):
     # entrada: se levantan los muros y se pintan los cuartos, como al cargar una plantilla
     p.css.append("@keyframes traza{from{stroke-dashoffset:1}}.muro{stroke-dasharray:1}.m1{animation:traza 1.5s " + MUEVE + " both}.m2{animation:traza 1.5s .25s " + MUEVE + " both}")
     p.css.append("@keyframes pinta{from{opacity:0}}.z{animation:pinta .7s " + SALE + " both}" + "".join(f".z{i}{{animation-delay:{.7 + i * .12:.2f}s}}" for i in range(6)))
-    p.escribir()
+    p.escribir(626)
 
 
 # ============================================================ figura 2: ZoneTask
@@ -349,7 +350,7 @@ def zonetask(tema):
         p.texto(*pos, txt, 23, 500, "suave", "medio", "d")
     p.texto(RX, Y + H + 48, "Datos de ejemplo", 21, 500, "suave", clase="d")
     p.css.append("@keyframes pinta{from{opacity:0}}.z{animation:pinta .7s " + SALE + " both}" + "".join(f".z{i}{{animation-delay:{.2 + i * .14:.2f}s}}" for i in range(6)))
-    p.escribir()
+    p.escribir(Y + H + 56)
 
 
 # ============================================================ figura 3: Ciclo Finca 4
@@ -439,7 +440,7 @@ def ciclofinca(tema):
     p.css.append("#al{transform-box:fill-box;transform-origin:center}")
     p.cuadros("#al", 4, [(0, "transform:scale(1)"), (2.8, "transform:scale(1)", SALE), (3.1, "transform:scale(1.14)", SALE), (3.6, "transform:scale(1)"), (4, "transform:scale(1)")])
     p.css.append("@keyframes traza{from{stroke-dashoffset:1}}.muro{stroke-dasharray:1}.m1{animation:traza 1.4s " + MUEVE + " both}.m2{animation:traza 1.4s .2s " + MUEVE + " both}")
-    p.escribir()
+    p.escribir(537)
 
 
 # ============================================================ figura 4: Cine Manager
@@ -484,7 +485,7 @@ def cine(tema):
         p.cuadros(f"#p{i}", total, k)
     p.cuadros("#no", total, [(0, "opacity:0"), (6.9, "opacity:0", SALE), (7.15, "opacity:1"), (8, "opacity:1", SALE), (8.5, "opacity:0"), (total, "opacity:0")])
     p.css.append("@keyframes traza{from{stroke-dashoffset:1}}.muro{stroke-dasharray:1}.m1{animation:traza 1.3s " + MUEVE + " both}.m2{animation:traza 1.3s .2s " + MUEVE + " both}")
-    p.escribir()
+    p.escribir(377)
 
 
 # ============================================================ figura 5: Indexa
@@ -539,7 +540,7 @@ def indexa(tema):
     p.css.append("#nb{transform-box:fill-box;transform-origin:center}")
     p.cuadros("#nb", total, [(0, "transform:scale(1)"), (abre + 1.0, "transform:scale(1)", SALE), (abre + 1.3, "transform:scale(1.07)", SALE), (abre + 1.8, "transform:scale(1)"), (total, "transform:scale(1)")])
     p.css.append("@keyframes traza{from{stroke-dashoffset:1}}.muro{stroke-dasharray:1}.m1{animation:traza 1.3s " + MUEVE + " both}.m2{animation:traza 1.3s .2s " + MUEVE + " both}")
-    p.escribir()
+    p.escribir(377)
 
 
 # ============================================================ botones
