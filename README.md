@@ -8,8 +8,6 @@ Desarrollador web full stack de Costa Rica, con un diplomado de la Universidad N
 
 ### Lote San Bernardino
 
-<a href="https://lote-san-bernardino.web.app"><img src="assets/lote.jpg" width="100%" alt="Página de inicio del sitio: título, botón de WhatsApp, foto del terreno, precio y área"></a>
-
 Sitio publicado para vender un terreno directamente, sin intermediarios. Lleva al comprador de las fotos y la ubicación a una conversación de WhatsApp con el mensaje ya escrito.
 
 **[Ver el sitio](https://lote-san-bernardino.web.app)** · `HTML` `CSS` `JavaScript` `Firebase Hosting`
